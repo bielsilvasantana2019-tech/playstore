@@ -1,3 +1,10 @@
+@data-href="https://www.gstatic.com/_/boq-play/_/ss/k=boq-play.PlayStoreUi.WWGauZv8P3s.L.X.O/am=6_YGQw8sRnBGuoctQA/d=1/ed=1/rs=AB1caFXsfyV96VGW9IgjsB4cy83oZqE9PA/m=appdetailsview,_b,_tp"
+@nonce="-61qTlZyMUbW7kXnS_nD9A"
+html, body {
+     height: 100%;
+    overflow: hidden
+}
+
 
 body {
   -webkit-font-smoothing: antialiased;
