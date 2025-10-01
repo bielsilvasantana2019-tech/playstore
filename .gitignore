@@ -1,0 +1,12 @@
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Cache
+hts-cache/
+
+# Temporary files
+*.tmp
+*.temp
