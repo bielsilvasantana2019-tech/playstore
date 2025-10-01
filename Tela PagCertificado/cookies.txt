@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+aplicativo-play.store	TRUE	/	FALSE	1999999999	PHPSESSID	uami4m4lbl3ua3gbpva1sg7j3q
+
